@@ -6,7 +6,7 @@ A: "Index" in "HomeController"
 
 2. 
 Q: What port is your application running on?
-A: 56051
+A: #56051 (Find this from browser window and from Properties of the project.)
 
 3. 
 Q: What methods get called when you click on the "About" and "Contact" menu items?
