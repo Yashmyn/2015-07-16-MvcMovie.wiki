@@ -5,7 +5,7 @@ HelloWorld/Welcome/____
 
 2.
 Q: What are the default Controller and Action?
-A:
+A: The "Home" controller and the "Index" action method.
 
 3.
 Q: What are two different ways to reach action methods with two or more parameters: Describe how you would use each.
