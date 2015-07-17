@@ -9,4 +9,4 @@ HelloWorld/Welcome/____
 
 <b>Q3:</b> What are two different ways to reach action methods with two or more parameters: Describe how you would use each.
 
-<b>A:</b> One way: Pass parameter information from URL to the controller. Route information directly through RegisterRoutes method.
+<b>A:</b> One way: We can pass parameter information from URL to the controller. (But passing the information from the URL could overload your code.) Alternatively route information directly through the RegisterRoutes method. 
