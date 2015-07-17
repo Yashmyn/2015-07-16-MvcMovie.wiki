@@ -1,4 +1,4 @@
-**Q1: **Explain the Default route in an MVC application (controller, action, id). Give an example controller name, action name, and a parameter.
+<b>Q1:</b> Explain the Default route in an MVC application (controller, action, id). Give an example controller name, action name, and a parameter.
 
 **A:  **It's in the RouteConfig.cs in the App_Start file. 
 HelloWorld/Welcome/____
