@@ -1,12 +1,12 @@
 <b>Q1:</b> Explain the Default route in an MVC application (controller, action, id). Give an example controller name, action name, and a parameter.
 
-<b>A:</b> It's in the RouteConfig.cs in the App_Start file. 
+   <b>A:</b> It's in the RouteConfig.cs in the App_Start file. 
 HelloWorld/Welcome/____
 
 <b>Q2:</b> What are the default Controller and Action?
 
-<b>A:</b> The "Home" controller and the "Index" action method.
+   <b>A:</b> The "Home" controller and the "Index" action method.
 
 <b>Q3:</b> What are two different ways to reach action methods with two or more parameters: Describe how you would use each.
 
-<b>A:</b> One way: Pass parameter information from URL to the controller. Route information directly through RegisterRoutes method.
+   <b>A:</b> One way: Pass parameter information from URL to the controller. Route information directly through RegisterRoutes method.
