@@ -6,7 +6,7 @@ Welcome to the 2015-07-16-MvcMovie wiki!
 
 <b>2. What port is your application running on?</b>
 
-#56051 (Find this from browser window and from Properties of the project.)
+56051 (Find this from browser window and from Properties of the project.)
 
 <b>3. What methods get called when you click on the "About" and "Contact" menu items?</b>
 
