@@ -1,11 +1,5 @@
-<b>Q1:</b> How does your DBContext derived class find the database?
+<b>1. How does your DBContext derived class find the database?</b>
 
-<b>A:</b>  ________________________.
+<b>2. Where are Connection Strings stored?</b>
 
-<b>Q1:</b> Where are Connection Strings stored?
-
-<b>A:</b>  _______.
-
-<b>Q1:</b> What is the format for a connection string?
-
-<b>A:</b>  ______________.
+<b>3. What is the format for a connection string?</b>
