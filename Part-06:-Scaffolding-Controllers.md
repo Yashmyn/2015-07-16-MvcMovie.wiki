@@ -1,11 +1,5 @@
-<b>Q1:</b> What file handles validation for numbers in this application?
+<b>1. What file handles validation for numbers in this application?</b>
 
-<b>A:</b>  ________________________.
+<b>2. What is the razor directive to repeat each movie?</b>
 
-<b>Q1:</b> What is the razor directive to repeat each movie?
-
-<b>A:</b>  _______.
-
-<b>Q1:</b> In waht folder is your database stored?
-
-<b>A:</b>  ______________.
+<b>3. In waht folder is your database stored?</b>
