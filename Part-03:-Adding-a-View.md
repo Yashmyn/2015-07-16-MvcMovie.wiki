@@ -7,5 +7,3 @@ A shared view is something that's implemented in only one place in the project, 
 It is an object that allowed us to pass parameters between the view template and the layout file. Here, the controller put the paramaters - aka dynamic data - in this ViewBag so that the view template could access it.
 
 <b>3. What does the @Html directive do? What does the ActionLink method generate in your page?</b>
-
-___________________________.
