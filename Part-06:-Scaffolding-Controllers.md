@@ -2,4 +2,4 @@
 
 <b>2. What is the razor directive to repeat each movie?</b>
 
-<b>3. In waht folder is your database stored?</b>
+<b>3. In what folder is your database stored?</b>
