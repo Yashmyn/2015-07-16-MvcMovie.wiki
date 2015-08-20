@@ -1,11 +1,5 @@
-<b>Q1:</b> Which HTTP verb is used to load the Edit form?
+<b>1. Which HTTP verb is used to load the Edit form?</b>
 
-<b>A:</b>  Get.
+<b>2. Which HTTP verb is used to store updates?</b>
 
-<b>Q1:</b> Which HTTP verb is used to store updates?
-
-<b>A:</b>  Post.
-
-<b>Q1:</b> Name 4 Razor directives that can help build a form to edit an item in your model. Describe what each of them do.
-
-<b>A:</b>  ______________.
+<b>3. Name 4 Razor directives that can help build a form to edit an item in your model. Describe what each of them do.</b>
